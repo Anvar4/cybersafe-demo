@@ -1,13 +1,13 @@
 import {
-  DiApple,
-  DiGithubAlt,
-  DiModernizr,
-  DiNpm,
-  DiProlog,
-  DiVisualstudio,
-  DiWindows,
-  DiWordpress,
-} from 'react-icons/di'
+    DiApple,
+    DiGithubAlt,
+    DiModernizr,
+    DiNpm,
+    DiProlog,
+    DiVisualstudio,
+    DiWindows,
+    DiWordpress,
+} from 'react-icons/di';
 
 export const featuredItems = [
   DiNpm,
@@ -41,5 +41,4 @@ export const navLinks = [
   { label: 'Videodarslar', path: '/videodarslar' },
   { label: 'Testlar', path: '/testlar' },
   { label: 'Qo‘llanmalar', path: '/qollanmalar' },
-   { label: 'Men haqimda', path: '/menhaqimda'}
 ]

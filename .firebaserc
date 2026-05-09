@@ -1,8 +1,0 @@
-{
-  "projects": {
-    "default": "yugur-uz-2",
-    "prod": "cybersafeuz"
-  },
-  "targets": {},
-  "etags": {}
-}

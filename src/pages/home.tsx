@@ -1,26 +1,19 @@
-import cyberman from '@/assets/image.png'
-import { Button } from '@/components/ui/button'
-import { Card } from '@/components/ui/card'
-import { featuredItems, programs } from '@/constants'
-import { FaArrowRightLong } from 'react-icons/fa6'
-import { useNavigate } from 'react-router-dom'
-import { useAuthState } from 'react-firebase-hooks/auth'
-import { auth } from '../firebase/index'
+import cyberman from '@/assets/image.png';
+import { Button } from '@/components/ui/button';
+import { Card } from '@/components/ui/card';
+import { featuredItems, programs } from '@/constants';
+import { FaArrowRightLong } from 'react-icons/fa6';
+import { useNavigate } from 'react-router-dom';
 
 const Home = () => {
   const navigate = useNavigate()
-  const [user] = useAuthState(auth)
 
-  // 🔹 "Boshlash" tugmasi uchun
   const handleClick = () => {
-    if (user) navigate('/videodarslar')
-    else navigate('/auth')
+    navigate('/videodarslar')
   }
 
-  // 🔹 Card bosilganda
   const handleCardClick = (path: string) => {
-    if (user) navigate(path)
-    else navigate('/auth')
+    navigate(path)
   }
 
   return (
